@@ -1,0 +1,2 @@
+# G-legacy
+Site officiel 
